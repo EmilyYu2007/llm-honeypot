@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Environment
+.env
+
+# Playwright
+ms-playwright/
+
+# Go runtime distribution (large, should be downloaded separately)
+go-windows/
+
+# OS
+.DS_Store
+Thumbs.db

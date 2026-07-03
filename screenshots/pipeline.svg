@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220">
+  <rect width="1000" height="220" fill="#0f172a" rx="12"/>
+  <text x="500" y="35" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="bold">五智能体协同流水线</text>
+
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Nodes -->
+  <g transform="translate(60,70)">
+    <rect width="150" height="100" rx="10" fill="#3b82f6" opacity="0.15" stroke="#3b82f6" stroke-width="2"/>
+    <text x="75" y="35" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="bold">1. 感知智能体</text>
+    <text x="75" y="60" text-anchor="middle" fill="#bfdbfe" font-size="11">特征提取</text>
+    <text x="75" y="78" text-anchor="middle" fill="#bfdbfe" font-size="11">AI攻击者识别</text>
+  </g>
+
+  <g transform="translate(250,70)">
+    <rect width="150" height="100" rx="10" fill="#f59e0b" opacity="0.15" stroke="#f59e0b" stroke-width="2"/>
+    <text x="75" y="35" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="bold">2. 决策智能体</text>
+    <text x="75" y="60" text-anchor="middle" fill="#fde68a" font-size="11">风险评分</text>
+    <text x="75" y="78" text-anchor="middle" fill="#fde68a" font-size="11">欺骗策略选择</text>
+  </g>
+
+  <g transform="translate(440,70)">
+    <rect width="150" height="100" rx="10" fill="#10b981" opacity="0.15" stroke="#10b981" stroke-width="2"/>
+    <text x="75" y="35" text-anchor="middle" fill="#6ee7b7" font-size="14" font-weight="bold">3. 响应智能体</text>
+    <text x="75" y="60" text-anchor="middle" fill="#a7f3d0" font-size="11">LLM生成响应</text>
+    <text x="75" y="78" text-anchor="middle" fill="#a7f3d0" font-size="11">认知一致性约束</text>
+  </g>
+
+  <g transform="translate(630,70)">
+    <rect width="150" height="100" rx="10" fill="#f43f5e" opacity="0.15" stroke="#f43f5e" stroke-width="2"/>
+    <text x="75" y="35" text-anchor="middle" fill="#fda4af" font-size="14" font-weight="bold">4. 分析智能体</text>
+    <text x="75" y="60" text-anchor="middle" fill="#fecdd3" font-size="11">攻击阶段判定</text>
+    <text x="75" y="78" text-anchor="middle" fill="#fecdd3" font-size="11">TTP抽取</text>
+  </g>
+
+  <g transform="translate(820,70)">
+    <rect width="150" height="100" rx="10" fill="#a855f7" opacity="0.15" stroke="#a855f7" stroke-width="2"/>
+    <text x="75" y="35" text-anchor="middle" fill="#d8b4fe" font-size="14" font-weight="bold">5. 报告智能体</text>
+    <text x="75" y="60" text-anchor="middle" fill="#e9d5ff" font-size="11">画像/IOC</text>
+    <text x="75" y="78" text-anchor="middle" fill="#e9d5ff" font-size="11">防御建议</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="210" y1="120" x2="250" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="400" y1="120" x2="440" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="590" y1="120" x2="630" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="780" y1="120" x2="820" y2="120" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow2)"/>
+</svg>

@@ -1,0 +1,68 @@
+/* 自定义滚动条与终端样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+#terminal-output::-webkit-scrollbar-thumb {
+  background: #166534;
+}
+
+/* 时间线 */
+.timeline-container {
+  position: relative;
+}
+
+.timeline-row {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.timeline-row.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.timeline-left {
+  position: relative;
+}
+
+.timeline-dot {
+  box-shadow: 0 0 0 4px #0f172a;
+}
+
+.timeline-line {
+  min-height: 24px;
+}
+
+.timeline-date {
+  position: relative;
+  padding-left: 56px;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+code {
+  background: rgba(99, 102, 241, 0.15);
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-family: ui-monospace, monospace;
+}
+
+#config-modal {
+  backdrop-filter: blur(4px);
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 外层六边形蜂巢 -->
+  <polygon points="60,8 102,32 102,80 60,104 18,80 18,32" fill="none" stroke="url(#honey)" stroke-width="4"/>
+  <polygon points="60,18 94,38 94,78 60,98 26,78 26,38" fill="#0f172a" opacity="0.9"/>
+
+  <!-- 内层盾牌 -->
+  <path d="M60 30 C60 30 80 38 80 52 C80 72 60 86 60 86 C60 86 40 72 40 52 C40 38 60 30 60 30 Z" fill="url(#shield)"/>
+
+  <!-- 盾牌内电路/网络节点 -->
+  <circle cx="60" cy="48" r="5" fill="#fff"/>
+  <circle cx="48" cy="60" r="4" fill="#38bdf8"/>
+  <circle cx="72" cy="60" r="4" fill="#38bdf8"/>
+  <circle cx="54" cy="72" r="3" fill="#f59e0b"/>
+  <circle cx="66" cy="72" r="3" fill="#f59e0b"/>
+
+  <line x1="60" y1="48" x2="48" y2="60" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="60" y1="48" x2="72" y2="60" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="48" y1="60" x2="54" y2="72" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="72" y1="60" x2="66" y2="72" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="54" y1="72" x2="66" y2="72" stroke="#f59e0b" stroke-width="1.5"/>
+
+  <!-- 顶部高光小点 -->
+  <circle cx="60" cy="14" r="3" fill="url(#glow)"/>
+</svg>

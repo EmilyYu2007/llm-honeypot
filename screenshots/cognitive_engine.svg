@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420">
+  <rect width="700" height="420" fill="#0f172a" rx="12"/>
+  <text x="350" y="40" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="bold">认知一致性引擎：数字孪生状态空间</text>
+
+  <!-- Main box -->
+  <rect x="180" y="70" width="340" height="320" rx="12" fill="#06b6d4" opacity="0.1" stroke="#06b6d4" stroke-width="2"/>
+
+  <!-- State items -->
+  <g transform="translate(210,100)">
+    <rect width="280" height="45" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1"/>
+    <text x="20" y="28" fill="#67e8f9" font-size="13" font-weight="bold">cwd</text>
+    <text x="80" y="28" fill="#a5f3fc" font-size="12">/home/admin/project</text>
+  </g>
+
+  <g transform="translate(210,160)">
+    <rect width="280" height="45" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1"/>
+    <text x="20" y="28" fill="#67e8f9" font-size="13" font-weight="bold">env</text>
+    <text x="80" y="28" fill="#a5f3fc" font-size="11">USER=admin HOME=/home/admin PATH=...</text>
+  </g>
+
+  <g transform="translate(210,220)">
+    <rect width="280" height="75" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1"/>
+    <text x="20" y="25" fill="#67e8f9" font-size="13" font-weight="bold">虚拟文件系统</text>
+    <text x="20" y="48" fill="#a5f3fc" font-size="11">/home/admin/project/README.md</text>
+    <text x="20" y="65" fill="#a5f3fc" font-size="11">/etc/passwd, /var/log/auth.log, ...</text>
+  </g>
+
+  <g transform="translate(210,315)">
+    <rect width="280" height="55" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1"/>
+    <text x="20" y="25" fill="#67e8f9" font-size="13" font-weight="bold">进程 / 历史命令</text>
+    <text x="20" y="45" fill="#a5f3fc" font-size="11">sshd[312], nginx[512], python3[899]</text>
+  </g>
+
+  <!-- Input/Output -->
+  <rect x="40" y="180" width="100" height="60" rx="8" fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="2"/>
+  <text x="90" y="215" text-anchor="middle" fill="#93c5fd" font-size="13">攻击命令</text>
+
+  <rect x="560" y="180" width="100" height="60" rx="8" fill="#10b981" opacity="0.2" stroke="#10b981" stroke-width="2"/>
+  <text x="610" y="215" text-anchor="middle" fill="#6ee7b7" font-size="13">一致响应</text>
+
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <line x1="140" y1="210" x2="180" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="520" y1="210" x2="560" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+</svg>

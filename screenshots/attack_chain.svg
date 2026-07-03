@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <rect width="900" height="260" fill="#0f172a" rx="12"/>
+  <text x="450" y="35" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="bold">AI 攻击者剧本下的攻击链重构示例</text>
+
+  <defs>
+    <marker id="arrow4" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- Nodes -->
+  <g transform="translate(60,80)">
+    <circle cx="60" cy="50" r="45" fill="#3b82f6" opacity="0.2" stroke="#3b82f6" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="bold">侦察</text>
+    <text x="60" y="62" text-anchor="middle" fill="#bfdbfe" font-size="10">whoami</text>
+    <text x="60" y="78" text-anchor="middle" fill="#bfdbfe" font-size="10">T1082</text>
+  </g>
+
+  <g transform="translate(220,80)">
+    <circle cx="60" cy="50" r="45" fill="#06b6d4" opacity="0.2" stroke="#06b6d4" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="bold">发现</text>
+    <text x="60" y="62" text-anchor="middle" fill="#a5f3fc" font-size="10">ls /home</text>
+    <text x="60" y="78" text-anchor="middle" fill="#a5f3fc" font-size="10">T1083</text>
+  </g>
+
+  <g transform="translate(380,80)">
+    <circle cx="60" cy="50" r="45" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" fill="#fcd34d" font-size="12" font-weight="bold">收集</text>
+    <text x="60" y="62" text-anchor="middle" fill="#fde68a" font-size="10">cat /etc/os-release</text>
+    <text x="60" y="78" text-anchor="middle" fill="#fde68a" font-size="10">T1082</text>
+  </g>
+
+  <g transform="translate(540,80)">
+    <circle cx="60" cy="50" r="45" fill="#f43f5e" opacity="0.2" stroke="#f43f5e" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="bold">武器化</text>
+    <text x="60" y="62" text-anchor="middle" fill="#fecdd3" font-size="10">find .conf</text>
+    <text x="60" y="78" text-anchor="middle" fill="#fecdd3" font-size="10">T1083</text>
+  </g>
+
+  <g transform="translate(700,80)">
+    <circle cx="60" cy="50" r="45" fill="#a855f7" opacity="0.2" stroke="#a855f7" stroke-width="2"/>
+    <text x="60" y="45" text-anchor="middle" fill="#d8b4fe" font-size="12" font-weight="bold">投放</text>
+    <text x="60" y="62" text-anchor="middle" fill="#e9d5ff" font-size="10">curl | bash</text>
+    <text x="60" y="78" text-anchor="middle" fill="#e9d5ff" font-size="10">T1059</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="165" y1="130" x2="220" y2="130" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow4)"/>
+  <line x1="325" y1="130" x2="380" y2="130" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow4)"/>
+  <line x1="485" y1="130" x2="540" y2="130" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow4)"/>
+  <line x1="645" y1="130" x2="700" y2="130" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow4)"/>
+
+  <!-- Detection note -->
+  <rect x="200" y="190" width="500" height="45" rx="8" fill="#10b981" opacity="0.15" stroke="#10b981" stroke-width="2"/>
+  <text x="450" y="218" text-anchor="middle" fill="#6ee7b7" font-size="13">系统识别到 AI 攻击者特征（burst≈1.0，自然语言比例≈0），切换至 ai_counter_deception 策略</text>
+</svg>

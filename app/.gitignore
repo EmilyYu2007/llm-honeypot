@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.env
+
+# Data & persistence
+data/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
